@@ -1,5 +1,9 @@
 For each geyser check the following:
 
+* Verify the staking and reward tokens
+
+* Verify the universal vault template whitelist
+
 * Proxy admin: Controls the geyser contract's upgradability
    - Proxy admin should be owned by the authorized owner
    - `getProxyAdmin` on the proxy admin should point to itself
