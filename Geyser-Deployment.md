@@ -22,7 +22,7 @@ yarn hardhat --network mainnet verify-geyser "NEW_GEYSER_PROXY_IMPL_ADDRESS"
 
 ### Post deployment checklist:
 
-* Verify the staking and reward tokens
+* Verify the staking and reward tokens (you can do this by calling `getGeyserData`
 
 * Verify the universal vault template whitelist
 
